@@ -3,7 +3,6 @@ import Image from 'next/image';
 
 const ProfileHomePage = async () => {
     const sessionData = await getUserSession();
-    
     const user = sessionData?.user || sessionData; 
 
     const defaultAvatar = "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=256&h=256&q=80";
